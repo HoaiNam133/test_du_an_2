@@ -6,7 +6,7 @@ import 'package:test_du_an_2/models/word_model.dart';
 
 part 'quiz_play_viewmodel.g.dart';
 
-@riverpod
+@Riverpod(keepAlive: true) // Thêm dòng này để dữ liệu không bị tự động xóa
 class QuizPlayViewModel extends _$QuizPlayViewModel {
   @override
   List<QuizQuestion> build() => [];

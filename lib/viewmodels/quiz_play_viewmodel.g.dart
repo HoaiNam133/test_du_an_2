@@ -20,7 +20,7 @@ final class QuizPlayViewModelProvider
         argument: null,
         retry: null,
         name: r'quizPlayViewModelProvider',
-        isAutoDispose: true,
+        isAutoDispose: false,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
@@ -41,7 +41,7 @@ final class QuizPlayViewModelProvider
   }
 }
 
-String _$quizPlayViewModelHash() => r'9545e587e0cc7b5e2a9635be9f0a11f0497f815e';
+String _$quizPlayViewModelHash() => r'347ef5b08e4de4e47333b10cf850fea8dd8702f4';
 
 abstract class _$QuizPlayViewModel extends $Notifier<List<QuizQuestion>> {
   List<QuizQuestion> build();

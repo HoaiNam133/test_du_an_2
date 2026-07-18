@@ -7,12 +7,14 @@ class QuizConfigScreen extends ConsumerStatefulWidget {
   final String configType; // 'scope' hoặc 'topic'
   final int totalWords;    // Tổng số từ khả dụng
   final String title;      // Tiêu đề của mục đã chọn
+  final String? topicId;   // Thêm topicId vào đây
 
   const QuizConfigScreen({
     super.key, 
     required this.configType, 
     required this.totalWords,
     required this.title,
+    this.topicId,
   });
 
   @override
@@ -142,9 +144,9 @@ class _QuizConfigScreenState extends ConsumerState<QuizConfigScreen> {
                     context, 
                     MaterialPageRoute(
                       builder: (context) => QuizCreatingScreen(
-                        // Truyền các thông số để màn hình sau thực hiện thuật toán
-                        topicId: widget.configType == 'topic' ? 'travel_id' : null, 
+                        topicId: widget.topicId, 
                         questionCount: int.tryParse(_questionCount) ?? 20,
+                        timeLimitMinutes: _timeLimit.toInt(), // Truyền số phút sang màn hình tiếp theo
                       )
                     )
                   );

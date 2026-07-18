@@ -9,7 +9,7 @@ part 'app.colors.g.dart';
 class AppColorsState extends _$AppColorsState {
   @override
   AppColorsTheme build() {
-    return AppColorsTheme.dark(); // by default at start
+    return AppColorsTheme.light(); // by default at start
   }
 
   // Hàm để UI gọi khi người dùng bấm switch đổi theme

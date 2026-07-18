@@ -91,6 +91,7 @@ class _QuizScopeSelectorScreenState extends ConsumerState<QuizScopeSelectorScree
                         configType: 'scope', 
                         totalWords: int.parse(selectedData['value']!),
                         title: _selectedScope,
+                        topicId: null, // Scope thì không lọc theo topicId
                       ),
                     ),
                   );

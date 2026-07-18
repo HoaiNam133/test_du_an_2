@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:logging/logging.dart';
-// <<< MỚI: Thêm các import cho Firebase và màn hình mới >>>
-import 'package:firebase_core/firebase_core.dart';
 import 'views/main_screen.dart';
 // <<< HẾT PHẦN MỚI >>>
 import 'views/pages/onboarding_screen.dart';
@@ -10,12 +8,7 @@ import 'res/app.context.extension.dart';
 
 final Logger _appLogger = Logger('WordWiseApp');
 
-// <<< MỚI: Cập nhật hàm main để khởi tạo Firebase >>>
-void main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-  
-  await Firebase.initializeApp();
-
+void main() {
   // 1. Cấu hình hệ thống logging
   Logger.root.level = Level.ALL;
   Logger.root.onRecord.listen((LogRecord record) {

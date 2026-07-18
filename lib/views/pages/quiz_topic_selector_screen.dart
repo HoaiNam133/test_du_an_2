@@ -108,6 +108,7 @@ class _QuizTopicSelectorScreenState extends ConsumerState<QuizTopicSelectorScree
                         configType: 'topic', 
                         totalWords: int.parse(selectedData['count']!),
                         title: _selectedTopic,
+                        topicId: selectedData['id'], // Truyền ID thật
                       ),
                     ),
                   );
